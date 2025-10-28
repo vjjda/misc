@@ -1,0 +1,19 @@
+# Path: .gitignore
+# Python
+__pycache__/
+*.py[cod]
+.Python
+# Môi trường ảo (Quan trọng!)
+.venv
+venv
+env
+
+# Logs và Output
+*.log
+dist/
+build/
+
+/tmp
+
+# macOS
+.DS_Store
